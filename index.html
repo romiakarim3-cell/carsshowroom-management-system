@@ -349,17 +349,6 @@
 
 </body>
 </html>
-```[cite: 2, 3, 4, 5, 6]
-
----
-
-### كيف تربط أزرار الكروت (`#featured-cars` و`#all-cars` و`#car-details` و`#reservation-form`) بالتبديل الفوري؟
-
-في الكود أعلاه، تم استبدال روابط الصفحات المنفصلة (`index.html`، `cars.html`، `carsdetails.html`، `reservation.html`، `success.html`) بأقسام داخل نفس الصفحة[cite: 2, 3, 4, 5, 6]. إذا كان ملف `js/script.js` يولّد أزرار "التفاصيل" أو "احجز الآن" أو يوجّه بعد إرسال النموذج إلى صفحة أخرى، يمكنك تمرير بيانات السيارة أو فتح القسم المطلوب عبر استدعاء:
-
-* فتح صفحة السيارات: `showView('cars', { category: 'Sedan' })`
-* فتح تفاصيل سيارة: `showView('details')` بعد تعبئة `#car-details`
-* فتح نموذج الحجز لسيارة معينة: تعبئة `#vehicle-id` و`#selected-car-box` ثم `showView('reservation')`
 * فتح صفحة نجاح الحجز: تعبئة `#success-summary` ثم `showView('success')`
 
 لو تحب أدمج لك `css/style.css` و`js/script.js` داخل هذا الملف أيضاً ليصبح ملفاً واحداً بالكامل بدون ملفات خارجية، ارفعهما هنا وسأدمجهم لك في نسخة جاهزة للرفع.
